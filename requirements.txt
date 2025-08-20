@@ -3,5 +3,6 @@ uvicorn
 pydantic
 pandas
 numpy
+apscheduler
 transformers
 torch
